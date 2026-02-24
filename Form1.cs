@@ -92,15 +92,15 @@ namespace casa
             }
 
            double  d3 = 0;
-            if (checkBox1.Checked=true){
+            if (checkBox1.Checked==true){
                 d3 = parcial * 0.03;
             }
             
             double d4 = 0;
-            if (cantidad >= 4 && (menu.Equals("Tijuana") || menu.Equals("Dodger dog"))){
-                 d4 = parcial * 0.3;
+            if (cantidad >= 4 && cantidad < 6 && (menu.Equals("Tijuana") || menu.Equals("Dodger dog"))){
+                 d4 = parcial * 0.03;
              
-            }else if (cantidad >= 6 && (menu.Equals("Tijuana") || menu.Equals("Dodger dog"))){
+            }else if (cantidad >= 6 && cantidad <8 && (menu.Equals("Tijuana") || menu.Equals("Dodger dog"))){
                 d4= parcial * 0.05;
              
             }else if (cantidad >= 8 && (menu.Equals("Tijuana") || menu.Equals("Dodger dog"))){
@@ -108,6 +108,16 @@ namespace casa
             }
 
             double total = (parcial - (d1+d2+d3+d4)-t);
+            
+            listBox2.Items.Add("nombre: " + nombre);
+            listBox2.Items.Add("nit: " + nit);
+            listBox2.Items.Add("cantidad: " + cantidad);
+            listBox2.Items.Add("d1: " + d1);
+            listBox2.Items.Add("d2: " + d2);
+            listBox2.Items.Add("d3: " + d3);
+            listBox2.Items.Add("d4: " + d4);
+            listBox2.Items.Add("Recargo Tarjeta: " + t);
+            listBox2.Items.Add("total" + total);
             dataGridView1.Rows.Add(nombre, nit, d1, d2,t, d3,d4,cantidad, total);
             
         }
