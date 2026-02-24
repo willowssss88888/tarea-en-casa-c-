@@ -1,0 +1,9 @@
+c:\users\willy\documents\visual studio 2012\Projects\casa\casa\bin\Debug\casa.exe.config
+c:\users\willy\documents\visual studio 2012\Projects\casa\casa\bin\Debug\casa.exe
+c:\users\willy\documents\visual studio 2012\Projects\casa\casa\bin\Debug\casa.pdb
+c:\users\willy\documents\visual studio 2012\Projects\casa\casa\obj\Debug\casa.csprojResolveAssemblyReference.cache
+c:\users\willy\documents\visual studio 2012\Projects\casa\casa\obj\Debug\casa.Form1.resources
+c:\users\willy\documents\visual studio 2012\Projects\casa\casa\obj\Debug\casa.Properties.Resources.resources
+c:\users\willy\documents\visual studio 2012\Projects\casa\casa\obj\Debug\casa.csproj.GenerateResource.Cache
+c:\users\willy\documents\visual studio 2012\Projects\casa\casa\obj\Debug\casa.exe
+c:\users\willy\documents\visual studio 2012\Projects\casa\casa\obj\Debug\casa.pdb
